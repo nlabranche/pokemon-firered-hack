@@ -15,13 +15,13 @@ const struct PokedexEntry gPokedexEntries[] =
 
     [NATIONAL_DEX_BULBASAUR] =
     {
-        .categoryName = _("SEED"),
-        .height = 7,
-        .weight = 69,
+        .categoryName = _("CHANCEUX"),
+        .height = 9,
+        .weight = 220,
         .description = gBulbasaurPokedexText,
         .unusedDescription = gBulbasaurPokedexTextUnused,
         .pokemonScale = 356,
-        .pokemonOffset = 16,
+        .pokemonOffset = 10,
         .trainerScale = 256,
         .trainerOffset = -2,
     },
@@ -54,13 +54,13 @@ const struct PokedexEntry gPokedexEntries[] =
 
     [NATIONAL_DEX_CHARMANDER] =
     {
-        .categoryName = _("LIZARD"),
-        .height = 6,
-        .weight = 85,
+        .categoryName = _("BAVARD"),
+        .height = 4,
+        .weight = 15,
         .description = gCharmanderPokedexText,
         .unusedDescription = gCharmanderPokedexTextUnused,
-        .pokemonScale = 410,
-        .pokemonOffset = 16,
+        .pokemonScale = 455,
+        .pokemonOffset = 15,
         .trainerScale = 256,
         .trainerOffset = -2,
     },
@@ -93,13 +93,13 @@ const struct PokedexEntry gPokedexEntries[] =
 
     [NATIONAL_DEX_SQUIRTLE] =
     {
-        .categoryName = _("TINY TURTLE"),
-        .height = 5,
-        .weight = 90,
+        .categoryName = _("LOYAL"),
+        .height = 11,
+        .weight = 268,
         .description = gSquirtlePokedexText,
         .unusedDescription = gSquirtlePokedexTextUnused,
-        .pokemonScale = 412,
-        .pokemonOffset = 16,
+        .pokemonScale = 356,
+        .pokemonOffset = 10,
         .trainerScale = 256,
         .trainerOffset = -2,
     },

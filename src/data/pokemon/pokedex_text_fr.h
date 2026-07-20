@@ -6,9 +6,9 @@ const u8 gDummyPokedexText[] = _(
 const u8 gDummyPokedexTextUnused[] = _("");
 
 const u8 gBulbasaurPokedexText[] = _(
-    "There is a plant seed on its back right\n"
-    "from the day this POKéMON is born.\n"
-    "The seed slowly grows larger.");
+    "Lucky apporte joie et bonne humeur\n"
+    "partout avec lui. On dit qu'il\n"
+    "porte chance à ses compagnons.");
 
 const u8 gBulbasaurPokedexTextUnused[] = _("");
 
@@ -27,9 +27,9 @@ const u8 gVenusaurPokedexText[] = _(
 const u8 gVenusaurPokedexTextUnused[] = _("");
 
 const u8 gCharmanderPokedexText[] = _(
-    "From the time it is born, a flame burns\n"
-    "at the tip of its tail. Its life would end\n"
-    "if the flame were to go out.");
+    "Fidgy répète tout ce qu'il entend\n"
+    "avec sa petite voix. Il adore\n"
+    "siffler des mélodies joyeuses.");
 
 const u8 gCharmanderPokedexTextUnused[] = _("");
 
@@ -48,9 +48,9 @@ const u8 gCharizardPokedexText[] = _(
 const u8 gCharizardPokedexTextUnused[] = _("");
 
 const u8 gSquirtlePokedexText[] = _(
-    "When it retracts its long neck into its\n"
-    "shell, it squirts out water with vigorous\n"
-    "force.");
+    "Demon est très protecteur envers\n"
+    "les siens. Il observe tout autour et\n"
+    "n'hésite pas à les défendre.");
 
 const u8 gSquirtlePokedexTextUnused[] = _("");
 

@@ -7,8 +7,8 @@ const struct MonCoords gMonBackPicCoords[] =
     },
     [SPECIES_BULBASAUR] =
     {
-        .size = MON_COORDS_SIZE(48, 32),
-        .y_offset = 16,
+        .size = MON_COORDS_SIZE(64, 64),
+        .y_offset = 0,
     },
     [SPECIES_IVYSAUR] =
     {
@@ -22,8 +22,8 @@ const struct MonCoords gMonBackPicCoords[] =
     },
     [SPECIES_CHARMANDER] =
     {
-        .size = MON_COORDS_SIZE(48, 48),
-        .y_offset = 10,
+        .size = MON_COORDS_SIZE(40, 64),
+        .y_offset = 0,
     },
     [SPECIES_CHARMELEON] =
     {
@@ -37,8 +37,8 @@ const struct MonCoords gMonBackPicCoords[] =
     },
     [SPECIES_SQUIRTLE] =
     {
-        .size = MON_COORDS_SIZE(56, 40),
-        .y_offset = 15,
+        .size = MON_COORDS_SIZE(56, 64),
+        .y_offset = 0,
     },
     [SPECIES_WARTORTLE] =
     {

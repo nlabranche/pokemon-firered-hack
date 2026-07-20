@@ -13,13 +13,13 @@ static void Task_SmoothBlendLayers(u8 taskId);
 
 static const u8 sMonPosAttributes[][PSA_MON_ATTR_COUNT] = {
                                   // TMHM_X, TMHM_Y, Y_OFFSET, ITEM_X, ITEM_Y
-    [SPECIES_BULBASAUR       - 1] = {22, 27, 48, 22, 41},
+    [SPECIES_BULBASAUR       - 1] = {9, 13, 40, 9, 28},
     [SPECIES_IVYSAUR         - 1] = {20, 27, 48, 21, 42},
     [SPECIES_VENUSAUR        - 1] = {27, 32, 32, 27, 51},
-    [SPECIES_CHARMANDER      - 1] = {20, 15, 56, 19, 30},
+    [SPECIES_CHARMANDER      - 1] = {21, 18, 48, 18, 30},
     [SPECIES_CHARMELEON      - 1] = {13, 17, 48, 15, 34},
     [SPECIES_CHARIZARD       - 1] = {27,  7, 40, 26, 25},
-    [SPECIES_SQUIRTLE        - 1] = {25, 19, 48, 26, 34},
+    [SPECIES_SQUIRTLE        - 1] = {9, 13, 40, 9, 28},
     [SPECIES_WARTORTLE       - 1] = {22, 19, 48, 23, 33},
     [SPECIES_BLASTOISE       - 1] = {18,  8, 40, 21, 25},
     [SPECIES_CATERPIE        - 1] = {21, 20, 48, 19, 36},

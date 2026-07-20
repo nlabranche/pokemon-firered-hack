@@ -470,10 +470,10 @@ const u8 *const gMonIconTable[] = {
 
 const u8 gMonIconPaletteIndices[] = {
     [SPECIES_NONE]        = 0,
-    [SPECIES_BULBASAUR]   = 1,
+    [SPECIES_BULBASAUR]   = 2,
     [SPECIES_IVYSAUR]     = 1,
     [SPECIES_VENUSAUR]    = 1,
-    [SPECIES_CHARMANDER]  = 0,
+    [SPECIES_CHARMANDER]  = 1,
     [SPECIES_CHARMELEON]  = 0,
     [SPECIES_CHARIZARD]   = 0,
     [SPECIES_SQUIRTLE]    = 0,
